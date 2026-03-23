@@ -2,6 +2,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+### test git for Sadique
+
 rho= 0.4e6 #keV/cm3
 v_dp =1e-3 #velocity in terms of c
 c=3e10 #velocity of light in cm/sec
@@ -77,7 +79,7 @@ plt.ylabel('rate ($kg^{-1}day^{-1}$)',fontsize=12)
 plt.loglog(energyH_keV, rateH, color="blue", label="rate dP for H")
 plt.loglog(energyH_keV, rateC, color="GREEN", label="rate dP for C")
 plt.loglog(energyH_keV, rateF, color="cyan", label="rate dP for F")
-plt.loglog(energyH_keV, rateT, color="red", label="rate dP for $C_2H_2F_4$")
+plt.loglog(energyH_keV, rateT, color="red", label="rateP for $C_2H_2F_4$")
 plt.grid()
 plt.legend(loc='best')
 
