@@ -5,7 +5,8 @@ from scipy.integrate import nquad
 import matplotlib.pyplot as plt
 from scipy.special import erf
 import pandas as pd
-from matplotlib.ticker import LogFormatterSciNotation
+from matplotlib.ticker import LogFormatterSciNotation 
+#hello
 
 # Physical constants
 c = 3.0e8  # speed of light (m/s)
