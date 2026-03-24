@@ -12,6 +12,9 @@ mass_C = 1.99 *1e-26 #mass of carbon atom in kg
 mass_F = 3.15 *1e-26 #mass of fluorine atom in kg
 barn=1e-24 #1 barn in cm^2
 epsilon=1e-8
+N_H=6.022e26
+N_C=5.018e25
+N_F=3.169e25
 xsectdpH=[]
 xsectdpF=[]
 xsectdpC=[]
@@ -55,9 +58,9 @@ for i in  range(len(energyH_keV)):
     print(f"the cross sections for H :{xsectdpH[i]}, C: {xsectdpC[i]}, and F : {xsectdpF[i]} for energy : {energyH_keV[i]}")
     xsectdpT.append((epsilon**2/v_dp)*xsection_total[i])
     print(F"the total cross section for C2H2F4:{xsectdpT[i]}")
-    rateH.append(term*xsectionH[i]*mass_H/energyH_keV[i])
-    rateF.append(term*xsectionF[i]*mass_F/energyF_keV[i])
-    rateC.append(term*xsectionC[i]*mass_C/energyC_keV[i])
+    rateH.append(term*xsectionH[i]*N_H/energyH_keV[i])
+    rateF.append(term*xsectionF[i]*N_F/energyF_keV[i])
+    rateC.append(term*xsectionC[i]*N_C/energyC_keV[i])
     print(f"the RATE for H :{rateH[i]}, C: {rateC[i]}, and F : {rateF[i]} for energy : {energyH_keV[i]}")
     rateT.append(0.02*rateH[i]+0.235*rateC[i]+0.745*rateF[i]) 
     print(f'the rate is {rateT[i]}, energy is {energyH_keV[i]}')
